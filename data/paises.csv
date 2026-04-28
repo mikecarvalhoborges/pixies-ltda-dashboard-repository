@@ -1,0 +1,10 @@
+id_pais,nome_pais,continente,idioma_principal,moeda,capital
+C01,Estados Unidos,América do Norte,Inglês,Dólar Americano,Washington D.C.
+C02,Nova Zelândia,Oceania,Inglês,Dólar Neozelandês,Wellington
+C03,França,Europa,Francês,Euro,Paris
+C04,Australia,Oceania,Inglês,Dólar Australiano,Camberra
+C05,Polonia,Europa,Polonês,Zloty,Varsóvia
+C06,Brasil,América do Sul,Portugues,Real,Brasilia
+C07,Japão,Ásia,Japonês,Iene,Tóquio
+C08,Coreia do Sul,Ásia,Coreano,Won,Seul
+C09,Reino Unido,Europa,Inglês,Libra Esterlina,Londres
